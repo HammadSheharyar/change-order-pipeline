@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Riverside Elementary Modernization",
+    "confidence": 0.97
+  },
+  "contract_number": {
+    "value": "CON-2025-041",
+    "confidence": 0.97
+  },
+  "change_order_number": {
+    "value": "CO-012",
+    "confidence": 0.97
+  },
+  "date": {
+    "value": "2026-04-02",
+    "confidence": 0.97
+  },
+  "requested_by": {
+    "value": "Summit Mechanical LLC",
+    "confidence": 0.97
+  },
+  "description": {
+    "value": "Provide and install two additional rooftop HVAC isolation dampers and tie into existing BMS controls per RFI #44.",
+    "confidence": 0.97
+  },
+  "amount": {
+    "value": 14250.0,
+    "confidence": 0.97
+  },
+  "schedule_impact_days": {
+    "value": 5,
+    "confidence": 0.97
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.921
+  },
+  "needs_review": false
+}

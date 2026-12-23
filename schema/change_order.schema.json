@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/schemas/change_order.schema.json",
+  "title": "ExtractedChangeOrder",
+  "description": "Validated construction change order extraction output with per-field confidence and review flag.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "project_name",
+    "contract_number",
+    "change_order_number",
+    "date",
+    "requested_by",
+    "description",
+    "amount",
+    "schedule_impact_days",
+    "approval_status",
+    "needs_review"
+  ],
+  "definitions": {
+    "string_field": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["value", "confidence"],
+      "properties": {
+        "value": { "type": ["string", "null"] },
+        "confidence": { "type": "number", "minimum": 0.0, "maximum": 1.0 }
+      }
+    },
+    "date_field": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["value", "confidence"],
+      "properties": {
+        "value": {
+          "type": ["string", "null"],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "confidence": { "type": "number", "minimum": 0.0, "maximum": 1.0 }
+      }
+    },
+    "number_field": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["value", "confidence"],
+      "properties": {
+        "value": { "type": ["number", "null"] },
+        "confidence": { "type": "number", "minimum": 0.0, "maximum": 1.0 }
+      }
+    },
+    "integer_field": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["value", "confidence"],
+      "properties": {
+        "value": { "type": ["integer", "null"] },
+        "confidence": { "type": "number", "minimum": 0.0, "maximum": 1.0 }
+      }
+    },
+    "approval_status_field": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["value", "confidence"],
+      "properties": {
+        "value": {
+          "type": ["string", "null"],
+          "enum": ["approved", "pending", "rejected", "draft", null]
+        },
+        "confidence": { "type": "number", "minimum": 0.0, "maximum": 1.0 }
+      }
+    }
+  },
+  "properties": {
+    "project_name": { "$ref": "#/definitions/string_field" },
+    "contract_number": { "$ref": "#/definitions/string_field" },
+    "change_order_number": { "$ref": "#/definitions/string_field" },
+    "date": { "$ref": "#/definitions/date_field" },
+    "requested_by": { "$ref": "#/definitions/string_field" },
+    "description": { "$ref": "#/definitions/string_field" },
+    "amount": { "$ref": "#/definitions/number_field" },
+    "schedule_impact_days": { "$ref": "#/definitions/integer_field" },
+    "approval_status": { "$ref": "#/definitions/approval_status_field" },
+    "needs_review": { "type": "boolean" }
+  }
+}

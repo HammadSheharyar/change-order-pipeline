@@ -1,0 +1,12 @@
+CHANGE ORDER # CO-012
+Project Name: Riverside Elementary Modernization
+Contract No: CON-2025-041
+Date Issued: 2026-04-02
+Requested By: Summit Mechanical LLC
+
+Description of Change:
+Provide and install two additional rooftop HVAC isolation dampers and tie into existing BMS controls per RFI #44.
+
+Change Order Amount: $14,250.00
+Schedule Impact: 5 calendar days
+Status: Approved

@@ -1,0 +1,6 @@
+numpy>=1.26.0
+pillow>=10.0.0
+easyocr>=1.7.1
+# Optional alternative OCR backend:
+# paddleocr>=2.7.0
+# paddlepaddle>=2.6.0

@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": null,
+    "confidence": 0.9
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.9
+  },
+  "change_order_number": {
+    "value": null,
+    "confidence": 0.9
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.9
+  },
+  "requested_by": {
+    "value": "Marcus Vance",
+    "confidence": 0.88
+  },
+  "description": {
+    "value": "swap the recessed fixtures in the East Wing corridor to wet-rated LED cans",
+    "confidence": 0.88
+  },
+  "amount": {
+    "value": 3120.0,
+    "confidence": 0.97
+  },
+  "schedule_impact_days": {
+    "value": null,
+    "confidence": 0.9
+  },
+  "approval_status": {
+    "value": "draft",
+    "confidence": 0.921
+  },
+  "needs_review": false
+}

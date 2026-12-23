@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Oakridge Water Treatment Plant",
+    "confidence": 0.97
+  },
+  "contract_number": {
+    "value": "WTR-9081",
+    "confidence": 0.97
+  },
+  "change_order_number": {
+    "value": "CO-007-REV2",
+    "confidence": 0.97
+  },
+  "date": {
+    "value": "2026-02-18",
+    "confidence": 0.97
+  },
+  "requested_by": {
+    "value": "Owner (City Utilities Dept.)",
+    "confidence": 0.97
+  },
+  "description": {
+    "value": "Credit/Deduction for deleting standby generator enclosure acoustic louvers",
+    "confidence": 0.55
+  },
+  "amount": {
+    "value": -6800.5,
+    "confidence": 0.97
+  },
+  "schedule_impact_days": {
+    "value": 0,
+    "confidence": 0.921
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.921
+  },
+  "needs_review": true
+}
