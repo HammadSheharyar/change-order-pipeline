@@ -389,6 +389,3 @@ change-order-pipeline/
 - **Transparent confidence:** Confidence is based on measurable signals rather than LLM self-assessment.
 - **Human-in-the-loop:** Uncertain or inconsistent results are flagged for manual verification.
 
-## License
-
-Add your preferred license here (e.g., MIT).

@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Lakeside Medical Center",
+    "confidence": 0.797
+  },
+  "contract_number": {
+    "value": "MED-2025-309",
+    "confidence": 0.797
+  },
+  "change_order_number": {
+    "value": "CO-024",
+    "confidence": 0.797
+  },
+  "date": {
+    "value": "2026-04-10",
+    "confidence": 0.797
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.74
+  },
+  "description": {
+    "value": "Omit terrazzo flooring in Corridor 2B and replace with sealed concrete per Va",
+    "confidence": 0.452
+  },
+  "amount": {
+    "value": -7500.0,
+    "confidence": 0.797
+  },
+  "schedule_impact_days": {
+    "value": 0,
+    "confidence": 0.757
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.757
+  },
+  "needs_review": true
+}
