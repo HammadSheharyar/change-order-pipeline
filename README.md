@@ -60,7 +60,7 @@ PDF / Image / TXT
 
 **Requirements:** Python 3.10–3.12 (tested with Python 3.11).
 
-```bash
+
 ## 1. Environment & Installation
 
 
