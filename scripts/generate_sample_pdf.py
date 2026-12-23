@@ -1,5 +1,5 @@
 from pathlib import Path
-import fitz
+import pymupdf as fitz
 
 OUT = Path("samples/co_04_scanned_sample.pdf")
 OUT.parent.mkdir(parents=True, exist_ok=True)

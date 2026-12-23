@@ -1,18 +1,34 @@
 # Change-Order Extraction Pipeline
 
-## Usage
-```bash
-make install
-# Optional for scanned PDFs:
-make install-ocr
+# Change-Order Extraction Pipeline
 
-# Deterministic / offline mode:
-make extract FILE=samples/co_01_clean_addition.txt
+A resilient document extraction pipeline that turns messy construction change orders (digital PDFs, scanned PDFs, images, or raw text) into **schema-validated JSON** with **grounded per-field confidence scores** and automated **`needs_review`** flagging.
 
-# With OpenAI or OpenAI-compatible open-source LLM (e.g., Ollama / Groq / OpenAI):
-export LLM_API_KEY="your-key"
-export LLM_BASE_URL="https://api.openai.com/v1" # or http://localhost:11434/v1 for Ollama
-export LLM_MODEL="gpt-4o-mini"                 # or qwen2.5:7b
-make extract FILE=samples/co_01_clean_addition.txt
+---
 
-make test
+## Project Structure
+
+```text
+change-order-pipeline/
+├── Makefile
+├── pytest.ini
+├── requirements.txt
+├── README.md
+├── ARCHITECTURE.md
+├── schema/
+│   └── change_order.schema.json     # Published JSON Schema (Draft 2020-12)
+├── src/change_order/
+│   ├── __init__.py
+│   ├── ingest.py                    # Native text / digital PDF / OCR fallback
+│   ├── extractor.py                 # OpenAI-compatible LLM + regex hybrid extractor
+│   ├── confidence.py                # Grounded multi-signal confidence scorer
+│   ├── validator.py                 # JSON Schema + domain & cross-field rules
+│   └── cli.py                       # CLI entrypoint (`make extract FILE=...`)
+├── scripts/
+│   ├── generate_sample_pdf.py       # Generates rasterized scanned PDF test sample
+│   ├── run_samples.py               # Runs pipeline on all samples into samples/outputs/
+│   └── evaluate_calibration.py      # Measures confidence calibration & review recall
+├── samples/                         # Sample inputs & committed JSON outputs
+└── tests/
+    ├── test_pipeline.py
+    └── test_pdf_and_ocr.py

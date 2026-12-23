@@ -2,3 +2,6 @@ openai>=1.30.0
 pymupdf>=1.24.0
 jsonschema>=4.22.0
 pytest>=8.0.0
+numpy>=1.26.0
+pillow>=10.0.0
+easyocr>=1.7.1  #automatically installs torch, torchvision, opencv-python-headless, scikit-image

@@ -5,7 +5,7 @@ import sys
 from dataclasses import dataclass
 from pathlib import Path
 
-import fitz  # PyMuPDF
+import pymupdf as fitz  # PyMuPDF
 
 
 @dataclass
@@ -42,11 +42,15 @@ def _ocr_with_easyocr(image_bytes: bytes) -> tuple[str, float]:
     import io
     import numpy as np
     from PIL import Image
-    import easyocr
+    import warnings
+    with warnings.catch_warnings():
+        warnings.filterwarnings("ignore", category=DeprecationWarning)
+        warnings.filterwarnings("ignore", category=UserWarning)
+        import easyocr
 
-    reader = easyocr.Reader(["en"], gpu=False, verbose=False)
-    img = np.array(Image.open(io.BytesIO(image_bytes)).convert("RGB"))
-    results = reader.readtext(img)
+        reader = easyocr.Reader(["en"], gpu=False, verbose=False)
+        img = np.array(Image.open(io.BytesIO(image_bytes)).convert("RGB"))
+        results = reader.readtext(img)
 
     lines: list[str] = []
     confs: list[float] = []
