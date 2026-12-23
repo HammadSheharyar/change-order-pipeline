@@ -10,7 +10,7 @@ import jsonschema
 
 SCHEMA_PATH = Path(__file__).resolve().parents[2] / "schema" / "change_order.schema.json"
 CONFIDENCE_THRESHOLD = 0.70
-OCR_THRESHOLD = 0.75
+OCR_THRESHOLD = 0.85
 
 
 def validate_and_flag(

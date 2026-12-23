@@ -20,8 +20,8 @@
     "confidence": 0.97
   },
   "description": {
-    "value": "Credit/Deduction for deleting standby generator enclosure acoustic louvers",
-    "confidence": 0.55
+    "value": "CREDIT / DEDUCTION for deleting standby generator enclosure acoustic louvers originally specified in Section 26 32 13.",
+    "confidence": 0.97
   },
   "amount": {
     "value": -6800.5,
@@ -35,5 +35,5 @@
     "value": "pending",
     "confidence": 0.921
   },
-  "needs_review": true
+  "needs_review": false
 }

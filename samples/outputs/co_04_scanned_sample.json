@@ -20,7 +20,7 @@
     "confidence": 0.791
   },
   "description": {
-    "value": "Furnish and install 140 LF of 8-inch storm drain piping at North Plaza due to utility conflict",
+    "value": "Furnish and install 140 LF of 8-inch storm drain piping at North Plaza due to utility conflict:",
     "confidence": 0.791
   },
   "amount": {
@@ -35,5 +35,5 @@
     "value": "approved",
     "confidence": 0.751
   },
-  "needs_review": false
+  "needs_review": true
 }
